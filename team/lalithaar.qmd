@@ -5,7 +5,6 @@ description: "PI at iSRL. Research direction, coordination, and hands-on data pr
 order: 1
 team-role: "Lead Researcher / PI"
 team-track: "Core Team 1"
-image: images/lalithaar.png
 about:
   template: trestles
   links:
